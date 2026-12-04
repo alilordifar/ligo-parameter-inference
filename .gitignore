@@ -8,3 +8,7 @@ artifacts_bundle.zip
 .vscode/
 notebooks/sbi-logs/
 tmp/
+# Locally supplied final dataset and preserved generated archive material
+aaron_dataset.zip
+junk/archives/
+junk/generated/
